@@ -20,12 +20,12 @@ previous process: PS
 12.TOP: to showing the current process.
 13.KILL: stop the process.
 14.KILL-9:to stop forcible, it means completely kill.
-15.KILL-19:stop the process id.
+15.KILL-19: stop the process id.
 16.kill-18: to resume
 2.PACKEGE MANAGEMENT
  it's process of upgrading and updating our system.
- sudo apt update: "means advanced packet tools"
- sudo apt upgrade: "means software upgrade is a major change replaces the entire versions, bug fix and security patch.
+ Sudo apt update: "means advanced packet tools"
+ Sudo apt upgrade: "means software upgrade is a major change replaces the entire versions, bug fix and security patch.
 
 
 
